@@ -660,6 +660,6 @@ def div_kwargs(
 2. Wang, Wang, Perdikaris. “Learning the solution operator of parametric PDEs with physics-informed DeepONets.” *Science Advances* 7.40 (2021): eabi8605.
 3. Lee, Huh, Jeong. “DeepONet-based surrogate modeling for bond option pricing.” *AIMS Mathematics* 11.3 (2026): 5853.
 4. Andreou, Han, Li. “Stock options pricing via machine learning methods combined with firm characteristics.” (2023).
-6. Jiao et al. “Solving forward and inverse PDE problems on unknown manifolds via physics-informed neural operators.” *arXiv:2407.05477* (2024).
-기존 연구의 가격 산출 정확도를 상회하고자 계획서에 MAE 0.4 USD를 목표 지표로 설정하였으나, 해당 연구는 ELS와 달리 액면가가 정규화되어 있지 않아 절대 오차를 직접 비교하기 어려우며, 기존 목표는 ELS 가격 산출 기준에서 상대적으로 달성하기 용이한 수준임.
-이에 따라 ELS의 액면가를 100으로 정규화하고, 원금 대비 MAE 0.4%라는 보다 엄격한 목표를 자체적으로 설정함. 5개 시드(seed 0~4)를 활용한 반복 실험에서 평균 MAE 0.369%, 표준편차 0.027%를 기록하여 강화된 목표를 달성함.
+5. Jiao et al. “Solving forward and inverse PDE problems on unknown manifolds via physics-informed neural operators.” *arXiv:2407.05477* (2024).
+6. 기존 연구의 가격 산출 정확도를 상회하고자 계획서에 MAE 0.4 USD를 목표 지표로 설정하였으나, 해당 연구는 ELS와 달리 액면가가 정규화되어 있지 않아 절대 오차를 직접 비교하기 어려우며, 기존 목표는 ELS 가격 산출 기준에서 상대적으로 달성하기 용이한 수준임.
+7. 이에 따라 ELS의 액면가를 100으로 정규화하고, 원금 대비 MAE 0.4%라는 보다 엄격한 목표를 자체적으로 설정함. 5개 시드(seed 0~4)를 활용한 반복 실험에서 평균 MAE 0.369%, 표준편차 0.027%를 기록하여 강화된 목표를 달성함.
